@@ -11,9 +11,9 @@ on our Apple Watch and AirPods recordings.
 
 ## Main results
 
-The watch column shows the better results from the two watch-only rules. One rule uses whitening to reduce the influence of high-variance directions in the vectors, while the both column reports results after combining the watch and earbud scores. We calculate the gains from these results before rounding our results.
+The watch column shows the better results from the two watch-only rules. One rule uses whitening to reduce the influence of high-variance directions in the vectors, and both column reports results after combining the watch and earbud scores. We calculate the gains from these results before rounding our results.
 
-The AirPods rows report results for B/C and A/D, in that order. Within each pair, the system classifies one person's clips using examples from the other. During training, we rotate the earbud data up to the angles shown in the table. The 45-degree limit reflects the variation in AirPods orientation across our recordings.
+Within each pair of the Airpods row, the system classifies one person's clips using examples from the other. During training, we rotate the earbud data up to the angles shown in the table. The 45-degree limit reflects the variation in AirPods orientation across our recordings.
 
 | Setting | Watch (%) | Both (%) | Gain (percentage points) |
 |---|---:|---:|---:|
@@ -22,7 +22,7 @@ The AirPods rows report results for B/C and A/D, in that order. Within each pair
 | AirPods pairs, recall with rotations up to 45 degrees | 78.2 / 62.8 | 80.8 / 68.0 | +2.6 / +5.1 |
 | Participant A, new-exercise recall for one workout type at a time, rotations up to 45 degrees | 36.2 | 39.3 | +3.0 |
 
-Giving the system the list of exercises in each session lets it relabel that session's clips. This raises participant
+Giving the system the list of exercises in each session lets it relabel that session's clips, which raises participant
 A's new-exercise recall from 39.3% to 54.3%.
 
 ## Install
