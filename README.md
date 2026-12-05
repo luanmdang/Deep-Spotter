@@ -55,16 +55,16 @@ make mmfit && make train && make evaluate-mmfit && python src/main.py mmfit-tabl
 Run `make search` separately for Table 2, stages 1 through 3. `make reproduce` also runs the Apple Watch and AirPods evaluations and requires the private recordings. Run `make help` to list all commands.
 
 Outputs go to `runs/`. Set `RUNS` to use another directory. Up to eight evaluations run at once by default. Set `JOBS`
-to change that limit. The times below are for our laptop.
+to change that limit.
 
 | Step | What it does |
-|---|---|---|
+|---|---|
 | `make mmfit` | Download the MM-Fit files and cut the recordings into windows. |
-| `make train` | Train the watch and earbud networks on five splits with three random seeds per split. The six earbud rotation limits are 0, 10, 20, 45, 90, and 180 degrees. | 
-| `make evaluate-mmfit` | Evaluate on MM-Fit test data and produce Table 2, stage 4. | 
-| `make windows embed` | Cut the private recordings into windows and run them through the trained networks. | 
-| `make evaluate-recordings` | Evaluate on the private recordings, including both pairs, and produce Table 2, stage 5. | 
-| `make report` | Write the results and analyses listed below. | 
+| `make train` | Train the watch and earbud networks on five splits with three random seeds per split. The six earbud rotation limits are 0, 10, 20, 45, 90, and 180 degrees. |
+| `make evaluate-mmfit` | Evaluate on MM-Fit test data and produce Table 2, stage 4. |
+| `make windows embed` | Cut the private recordings into windows and run them through the trained networks. |
+| `make evaluate-recordings` | Evaluate on the private recordings, including both pairs, and produce Table 2, stage 5. |
+| `make report` | Write the results and analyses listed below. |
 | `make search` | Search for encoder settings on MM-Fit validation workouts for Table 2, stages 1 through 3. |
 
 `make train` also trains networks that leave out two known exercises at a time. The evaluation treats the held-out
