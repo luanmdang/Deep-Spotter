@@ -52,7 +52,9 @@ Run these commands with the public MM-Fit data to reproduce Table 2, stage 4, an
 make mmfit && make train && make evaluate-mmfit && python src/main.py mmfit-tables
 ```
 
-Run `make search` separately for Table 2, stages 1 through 3. `make reproduce` also runs the Apple Watch and AirPods evaluations and requires the private recordings. Run `make help` to list all commands.
+Run `make search` separately for Table 2, stages 1 through 3. `make reproduce` also runs the Apple Watch and AirPods evaluations and requires the private recordings.
+
+Run `make help` for the Make targets or `python src/main.py --help` for individual commands.
 
 Outputs go to `runs/`. Set `RUNS` to use another directory. Up to eight evaluations run at once by default. Set `JOBS`
 to change that limit.
@@ -81,24 +83,6 @@ Report files go to `runs/report/`. `make search` prints its results to the termi
 | Appendix A, time between example and test and which earbud was worn | `error_analysis.txt` |
 
 `make test` runs unit tests on synthetic data. `make lint` runs Ruff on the source and tests.
-
-## Layout
-
-Run individual commands with `python src/main.py <command>`.
-
-```text
-src/
-  main.py             Command-line entry point
-  data.py             MM-Fit downloads and windowing, Sensor Logger exports, exercise labels, and set markers
-  models.py           Network definitions, training, and data augmentation
-  enroll.py           MM-Fit splits, enrollment, whitening, relabeling, and score fusion
-  mmfit.py            MM-Fit test results, encoder search, and validation scores
-  recordings.py       Windowing and evaluation for the private recordings
-  pairs.py            Evaluation on the two participant pairs
-  report.py           Result tables and error analysis
-tests/                Unit tests
-data/marks.json       Set intervals for the private recordings
-```
 
 ## License
 
