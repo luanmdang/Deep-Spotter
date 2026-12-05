@@ -1,12 +1,12 @@
 # Deep-Spotter
 
-Code for the paper *Deep-Spotter: When Does a Second Device Help? Few-Shot Enrollment of New Gym Exercises with a Smartwatch and Earbuds*.
+This is the codebase for the paper "Deep-Spotter: When Does a Second Device Help? Few-Shot Enrollment of New Gym Exercises with a Smartwatch and Earbuds".
 
 Deep-Spotter adds a new gym exercise from one five-second motion clip. Each device has a one dimensional convolutional network that turns its motion data into a 128-value vector. This system stores vectors as references for the exercise.
 
 To classify a clip, it compares the new vectors with the stored references. It then combines the watch and earbud similarity scores using weights fitted on validation data and predicts the exercise with the highest score.
 
-We trained the networks on MM-Fit, which uses a smartwatch and eSense earbuds. We evaluated the method on MM-Fit and
+We trained the networks on the MM-Fit dataset, which uses a smartwatch and eSense earbuds. We evaluated the method on MM-Fit and
 on our Apple Watch and AirPods recordings.
 
 ## Main results
